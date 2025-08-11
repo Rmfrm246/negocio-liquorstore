@@ -1,0 +1,272 @@
+#btn-aside{
+
+  display: none;
+
+}
+
+body{
+  margin:0;
+  display:flex;
+  flex-direction:column;   /* header/nav arriba, footer abajo */
+  min-height:100vh;
+  font-size: 16px;
+  background-color: #ffffff;
+    font-family: sans-serif; 
+      
+}
+
+/* parte del header no responcive */
+.header{
+background-color: rgb(7, 0, 0);
+width: 100%;
+height: 88px;
+display: grid;
+grid-template-columns: repeat(3,1fr);
+border: 1px solid black;
+justify-content: center;
+position: relative;
+gap: 0px;
+
+}
+
+.header > h1{
+
+    color: rgb(255, 255, 255);
+  font-size: 2rem;
+    font-family: cursive;
+  flex: 4;
+  overflow: hidden;
+  grid-column: 1;
+  padding-left: 5px;
+  font-family: sans-serif;  
+  
+}
+
+.header_container_logo{
+    
+background-color: rgb(104, 9, 116);
+height:80px;
+width: 80px;
+border: 1px solid black;
+border-radius: 100px;
+background-image: url(/imagenes/foto-tienda.jpg);
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+z-index: 10;
+transition: 1s;
+grid-column: 1;
+align-items: first baseline;
+
+}
+.header_container_logo:hover{
+
+    height:120px ;
+    width: 120px;
+}
+
+.header_container_logo > img{
+
+    background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+
+}
+
+.header_p{
+
+color: white;
+    
+    font-size: x-large;
+    padding-right: 4px;
+  margin-bottom: 5px;
+  
+  
+}
+
+/* parte del nav no responcive*/
+.nav{
+
+background-color: rgb(255, 255, 255);
+width: 100%;
+height: 35px;
+display: flex;
+
+justify-content: right;
+
+
+}
+
+.nav_element{
+  
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+
+  font-size: x-large;
+  z-index: 5;
+  display: inline-block;
+  width: 150px;
+  background-color: rgb(255, 255, 255);
+
+  transition: .5s;
+
+  text-align: center;
+  padding: 4px;
+  
+}
+
+.nav_element:hover{
+
+color: rgb(255, 0, 0);
+ 
+ 
+ 
+}
+
+
+.container_btn{
+  position: relative;
+  width: 100%;
+height: auto;
+  margin-top: auto;
+  
+  background-color: rgb(255, 255, 255);
+  text-align: center;
+
+
+}
+.btn{
+background-color: #ffffff;
+position: relative;
+width: 90%;
+height: 30px;
+margin-top: 4px;
+border-radius: 10px;
+
+
+}
+.carrito{
+background-color: rgb(255, 255, 255);
+width: 100%;
+height: auto;
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+
+}
+
+
+/* parte del footer*/
+
+.footer{
+  background-color: rgb(0, 0, 0);
+  position:relative;        /* ya no tapa nada                   */
+  width:100%;
+  height:150px;
+  margin-top:auto;          /* empuja el footer al fondo         */
+}
+
+.producto-carrito{
+
+  border: 1px solid black;
+  height: auto;
+  margin: 5px;
+  background-color: #ffffff;
+  text-align: center;
+  padding: 5px;
+  overflow: hidden;
+  border-radius: 15px;
+
+}
+#btn-eliminar{
+
+width: 100%;
+background-color: #f34646;
+font-weight: bold;
+border: 1px solid black;
+border-radius: 10px;
+scale: 1;
+}
+
+#btn-eliminar:hover{
+
+height: 25px;
+
+}
+
+.caja-total{
+
+  width: 94%;
+  border-radius: 15px;
+  
+  display: flex;
+  justify-content: right;
+  padding: 10px;
+
+}
+
+.caja-total > label{
+
+  font-weight: bold;
+  padding-right: 15px;
+  font-size: x-large;
+
+}
+
+.caja-total > input{
+
+  width: 40%;
+  font-size: larger;
+  color: #000;
+  font-size: larger;
+  font-weight: bold;
+}
+.btn-paypal{
+
+width: 60%;
+position: relative;
+justify-self: center;
+
+}
+
+
+/*------------------------------------------------------------------------------------------------------------*/
+/* botones visibles solo en móvil */
+@media(max-width:700px){
+  .toggle{display:inline-block;
+    
+  }
+  #btn-aside{
+    display: block;
+  }
+  
+  /* ASIDE – cerrado / abierto */
+  .aside{
+    position:fixed; left:0; top:123px;
+    width:200px; height:40%;
+    background:rgb(247, 222, 222);
+    transform:translateX(-100%);   /* escondido */
+    transition:transform .3s;
+    z-index:1000;
+    
+  }
+  .aside.open{transform:translateX(0);}  /* visible */
+  
+  /* NAV – plegado / desplegado */
+  .nav{
+  overflow: hidden;
+  font-size: 1%;
+  }
+
+  .nav_element{
+
+    font-size: 1rem;
+
+  }
+  .header > h1{
+
+    font-size: 1rem
+
+  }
+
+}
+

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Crear Producto</title>
+  <link rel="stylesheet" href="/css/addproductocss.css">
+  <script src="https://kit.fontawesome.com/f0ace4cb16.js" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/png" sizes="16x16" href="/imagenes/android-icon-36x36.png">
+
+</head>
+<body>
+
+
+  
+    
+<header class="header">
+    <h1>Liquor store la boca</h1> 
+    
+
+<div class="header_container_logo">
+</div>
+
+</header>
+
+<nav class="nav">
+  <a href="/html/panel.html" class="nav_element">Atras  <i class="fa-solid fa-rotate-left"></i></a>
+
+<a href="/index.html" class="nav_element">Inicio  <i class="fa-solid fa-house"></i>  </a>
+
+<!--
+
+--> 
+
+</nav>
+
+  
+<h2>formulario para añadir productos ala tienda </h2>
+
+  <form id="formulario" class="form">
+
+    <label class="label">Nombre:  <input type="text" id="nombre" required class="input" placeholder="nombre"></label><br>
+    
+    <label class="label">Precio: <br> <input type="number" id="precio" required class="input" placeholder="precio"></label><br>
+    
+    <label class="label">Imagen (URL): <input type="text" id="imagen" required class="input" placeholder="url de la imagen"></label><br>
+    
+    <label class="label">Descripcion: <input type="text" id="descripcion" class="input" placeholder="Descripcion"></label><br>
+    
+    <label class="label">cantidad: <input type="text" id="cantidad" class="input" placeholder="cantidad"></label><br>
+    
+    <label class="label">Categoría:
+      <select id="categoria" required class="categoria">
+        <option value="ron">Ron</option>
+        <option value="cervesa">Cervesa</option>
+        <option value="vino">Vino</option>
+        <option value="whiskey">whiskey</option>
+        <option value="otros">Otros</option>
+        <option value="mgastable">Material gastable</option>
+      </select>
+      
+    </label><br><br><br>
+    
+    <button  id="botom" class="boton">añadir producto </button>
+    
+  </form>
+  
+ 
+ <script src="/js/frontend.js" defer></script>
+
+
+
+</body>
+</html>

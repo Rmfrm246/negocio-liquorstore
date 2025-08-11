@@ -1,0 +1,534 @@
+a{
+  text-decoration: none;
+  color: #000;
+}
+
+#btn-aside{
+
+  display: none;
+
+}
+
+#acceso_rapido{
+
+    font-size: xx-large;
+    text-align: center;
+
+}
+html{
+
+  scroll-behavior: smooth;
+
+}
+body{
+  margin:0;
+  display:flex;
+  flex-direction:column;   /* header/nav arriba, footer abajo */
+  min-height:100vh;
+  font-size: 16px;
+  background-color: #ffffff;
+ cursor: url('/imagenes/extraviejo32px.png'), auto;
+  font-family: sans-serif; 
+  
+}
+h3, section_h3{
+
+    color: rgb(0, 0, 0);
+    font-size: 350%;
+    text-align: center;
+   
+    margin: 0px;
+
+}
+.container_foto{
+  position:relative;        /* deja de flotar sobre todo         */
+  width:100%;
+  left:auto;
+}
+
+main {
+  flex: 1;             /* ocupa el resto del espacio */
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.layout {
+  display: flex;
+  flex: 1;
+  min-height: 100vh;
+  padding: 5px;
+
+}
+
+
+/* parte del header no responcive */
+.header{
+background-color: rgb(7, 0, 0);
+width: 100%;
+height: 88px;
+display: grid;
+grid-template-columns: repeat(3,1fr);
+border: 1px solid black;
+justify-content: center;
+position: relative;
+gap: 0px;
+
+}
+
+.header > h1{
+
+    color: rgb(255, 255, 255);
+  font-size: 2rem;
+    
+  flex: 4;
+  overflow: hidden;
+  grid-column: 1;
+  padding-left: 5px;
+  font-family: sans-serif;  
+  
+}
+
+.header_container_logo{
+    
+background-color: rgb(104, 9, 116);
+height:80px;
+width: 80px;
+border: 1px solid black;
+border-radius: 100px;
+background-image: url(/imagenes/logo.jpg);
+background-size: contain;
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+z-index: 10;
+transition: 1s;
+grid-column: 1;
+align-items: first baseline;
+
+}
+.header_container_logo:hover{
+
+    height:120px ;
+    width: 120px;
+    box-shadow: 0px 1px 20px 10px red;
+    
+}
+
+.header_container_logo > img{
+
+    background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+
+}
+
+.header_p{
+
+color: white;
+    
+    font-size: x-large;
+    padding-right: 4px;
+  margin-bottom: 5px;
+  
+  
+}
+
+/* parte del nav no responcive*/
+.nav{
+
+background-color: rgb(255, 255, 255);
+width: 100%;
+height: 35px;
+display: flex;
+
+justify-content: space-around;
+
+
+}
+
+.nav_element{
+  
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+
+  font-size: x-large;
+  z-index: 5;
+  display: inline-block;
+  width: 150px;
+  background-color: rgb(255, 255, 255);
+
+  transition: .5s;
+
+  text-align: center;
+  padding: 4px;
+  
+}
+
+.nav_element:hover{
+
+color: rgb(255, 0, 0);
+ 
+ 
+ 
+}
+
+
+/* parte del footer*/
+
+.footer{
+  background-color: rgb(0, 0, 0);
+  position:relative;        /* ya no tapa nada                   */
+  width:100%;
+  height:auto;
+  margin-top:auto;          /* empuja el footer al fondo         */
+color: #fff;
+text-align: center;
+font-size: 25px;
+}
+
+
+/* parte del aside no responcive*/
+
+.aside {
+  width: 220px;       /* fijo */
+  background: rgb(255, 255, 255);
+  opacity: .9;
+  padding: 10px;
+ 
+  height: 350px;
+  position: sticky;
+  top: 50px;
+  margin-top:10px;
+  
+  padding-bottom: 50px;
+  border: 2px solid black;
+ border-radius: 0px 50px 15px 0px;
+  
+}
+
+
+.aside_ul{
+
+  list-style: none;
+
+  position: absolute;
+  right:95px;
+  bottom: 30px;
+  
+
+
+}
+.aside_li{
+    text-decoration: none;
+    font-size: x-large;
+    color: #000;
+    margin-top: 8px;
+
+
+}
+
+.aside_li:hover{
+
+    border: 2px solid black;
+   font-size: x-large;
+    font-weight: bold;
+
+}
+
+
+
+
+/* parte del section no responcive*/
+.section {
+  flex: 1;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 5px;
+  background-color:#ffffff;
+  padding: 20px;
+
+  box-sizing: border-box;
+
+
+}
+
+
+
+.section > div {
+  background: #ffffff;
+  padding: 4px;
+  border: 1px solid #000000;
+  border-radius: 20px;
+}
+
+
+
+
+.producto {
+  border: 1px solid #000000;
+  padding: 10px;
+  width: 150px;
+  text-align: center;
+  background-color: #ffffff;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.producto > button{
+
+  background-color: #a1f8a1;
+  color: #000;
+  font-weight: bolder;
+  width: 80%;
+  border-radius: 10px;
+}
+
+ .producto > button:hover{
+
+
+  background-color: #00ff00;
+
+ }
+ .producto:hover{
+
+  transform: translateY(-10px);
+  background-color: #ffffff;
+  transition: .5s;
+
+ }
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  width: 250px;
+  position: relative;
+  font-size: 8px;
+}
+#modal-precio{
+font-size: large;
+font-weight: bold;
+
+}
+#modal-cantidad{
+
+height: 25px;
+width: 50%;
+
+}
+#modal-precio{
+width: 60%;
+margin: 10px;
+border: none;
+
+}
+#lbl_total{
+font-size: large;
+font-weight: bold;
+margin-right: 5px;
+}
+#inttotal{
+margin-top: 10px;
+width: 65%;
+color: #a00;
+font-weight: bold;
+font-size: large;
+
+}
+#btn-añadir{
+
+margin-top: 10px;
+width: 90%;
+background-color: #55ff55;
+
+}
+.close {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.caja-fotos{
+
+  width: 500Px;
+  height: 450px;
+  position: relative;
+  animation: animate 15s step-start infinite;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+padding: 10px;
+background-image: url('/imagenes/foto-tienda.jpg');
+background-size: contain;
+background-repeat: no-repeat;
+margin-bottom: 5px; 
+}
+
+.slide {
+  width: 300px;
+  height: 100%;
+  object-fit: cover;
+  margin: 5px;
+}
+
+.caja-presentacion{
+
+  width: 300px;
+  height: 350px;
+  margin: 10px;
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: rgb(255, 255, 255);
+align-self: center;
+background-repeat: no-repeat;
+background-size: contain;
+box-shadow: 0px 1px 30px 1px  rgb(243, 126, 126);
+}
+
+p{
+  text-align: center;
+  color: #000;
+}
+
+.instagram{
+
+  width: 40px;
+  height: 40px;
+  background-image: url(/imagenes/instagram.png);
+  background-size: contain;
+
+}
+#caja-ron{
+background-image: url('/imagenes/2017934-A_1.jpg');
+}
+#caja-cervesa{
+background-image: url('/imagenes/2067591-A_3.jpg');
+}
+#caja-vino{
+  background-image: url('/imagenes/2176661-A_3.jpg');
+  
+}
+#caja-otros{
+background-image: url('/imagenes/images.jpeg');
+height: 165px;
+}
+#caja-whiskey{
+
+  background-image: url('/imagenes/190e713b21087ddac4b290f9f600af88_600x.webp');
+}
+
+
+
+
+/*------------------------------------------------------------------------------------------------------------*/
+/* botones visibles solo en móvil */
+@media(max-width:700px){
+  .toggle{display:inline-block;
+    
+  }
+  #btn-aside{
+    display: flex;
+    width: 25%;
+    align-self: last baseline;
+    color: #000;
+    position: relative;
+    background-color: #fff;
+    height: 45px;
+    justify-content: space-around;
+    font-size: larger;
+    padding-top: 8px;
+    border: 1px solid black;
+    
+    margin: 5px;
+  }
+  
+  /* ASIDE – cerrado / abierto */
+  .aside{
+    position:fixed; left:0; top:123px;
+    width:200px; height:40%;
+    background:rgb(255, 255, 255);
+    transform:translateX(-100%);   /* escondido */
+    transition:transform .3s;
+    z-index:1000;
+    opacity: .9;
+    
+  }
+  .aside.open{transform:translateX(0);}  /* visible */
+  
+
+  .nav{
+  overflow: hidden;
+  font-size: 1%;
+  }
+
+  .nav_element{
+
+    font-size: 1rem;
+
+  }
+  .header > h1{
+
+    font-size: 1rem
+
+  }
+
+  .section > div {
+  background: #ffffff;
+  padding: 4px;
+  border: 1px solid #000000;
+  border-radius: 10px;
+
+}
+
+
+
+.producto {
+  border: 1px solid #000000;
+  padding: 10px;
+  text-align: center;
+  background-color: #ffffff;
+  width: 100%;
+  
+}
+
+.section {
+  flex: 1;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 5px;
+  background-color:#ffffff;
+  padding: 20px;
+  box-sizing: border-box;
+
+
+}
+
+.caja-fotos{
+
+  width: 90%;
+
+
+}
+
+
+
+
+}
+

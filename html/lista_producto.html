@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lista de productos</title>
+    <link rel="stylesheet" href="/css/listap.css">
+        <script src="https://kit.fontawesome.com/f0ace4cb16.js" crossorigin="anonymous"></script>
+        <link rel="icon" type="image/png" sizes="16x16" href="/imagenes/android-icon-36x36.png">
+
+</head>
+<body>
+    
+    <header class="header">
+        
+        <button class="buscar" id="buscar">buscar  <i class="fa-solid fa-magnifying-glass"></i></button>
+        <input type="text" class="input" id="bus" placeholder="buscar producto">
+    </header>
+    <nav class="nav">
+       
+          <a href="/html/panel.html" class="a"> atras</a>
+  
+    </nav>
+
+
+        <div class="container_form">
+            
+            <input type="text" id="id" class="intp" placeholder="ID" readonly>
+            <input type="text" id="nomp" class="intp" placeholder="nombre">
+            <input type="text" id="imgp" class="intp" placeholder="direccion de imagen de la foto del producto">
+            <input type="text" id="desp" class="intp" placeholder="descripcion del producto">
+            <input type="text" id="prep" class="intp" placeholder="precio del producto"><br><br>
+
+            <label for="">categoria de la bebida  </label>
+
+            <select name="" id="categorias" class="intp">
+                <option value="1">Ron</option>
+                <option value="2">Cerveza</option>
+                <option value="3">vino</option>
+                <option value="4">whitkey</option>
+                <option value="5">Otros</option>
+                <option value="6">material gastable</option>
+
+            </select><br><br>
+
+            <button class="btn" id="actializar" type="submit">Actualizar  <i class="fa-solid fa-pen-to-square"></i></button><br>
+            <button class="btn" id="eliminar" type="submit">Eliminar <i class="fa-solid fa-trash"></i></button>
+            
+        </div>
+  
+
+
+
+        
+    
+
+    <section class="lista" id="lista">
+        
+
+    </section>
+
+
+
+<script src="/js/listap.js"></script>
+
+</body>
+</html>

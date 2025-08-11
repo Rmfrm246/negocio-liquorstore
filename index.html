@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquor store la boca</title>
+    <link rel="stylesheet" href="/css/estilo.css">
+    
+<script src="https://kit.fontawesome.com/f0ace4cb16.js" crossorigin="anonymous"></script>
+ <script src="/js/toggle.js" defer></script>
+<link rel="icon" type="image/png" sizes="16x16" href="/imagenes/android-icon-36x36.png">
+
+
+</head>
+<body>
+    
+<header class="header">
+    <h1>Liquor store la boca</h1> 
+    
+
+<div class="header_container_logo">
+</div>
+
+
+</header>
+
+<nav class="nav">
+    
+        
+          <a href="/index.html" class="nav_element" ><i class="fa-solid fa-house"></i>   Inicio</a>
+
+    <a href="https://maps.app.goo.gl/w2xGrHE5XYxQ6kek6" target="_blank" class="nav_element"><i class="fa-solid fa-location-dot"></i>   Ubicacion</a>
+    <a href="/html/contacto.html" class="nav_element"> <i class="fa-solid fa-phone"></i> Contacto</a>
+    <!--
+        <a href="" class="nav_element">Sobre nosotros</a>
+    --> 
+    <a href="/html/carrito.html" class="nav_element"> <i class="fa-solid fa-cart-shopping"></i>   carrito</a>
+</nav>
+    <button id="btn-aside" class="toggle"><i class="fa-solid fa-bars" class="icomenu"></i>menu</button>
+    
+    
+    <div class="caja-fotos"></div>
+ 
+
+ <div class="layout">
+     
+     
+     <aside class="aside">
+         
+         <ul class="aside_ul">
+             
+             <p id="acceso_rapido">principal</p> 
+            
+             
+             <hr>
+            
+                <li class="aside_li"><a href="#hmg">Material gastable</a></li>
+                
+             <li class="aside_li"><a href="#hron">Ron</a></li>
+             <li class="aside_li"><a href="#hcervesa">cervesa</a></li>
+             <li class="aside_li"><a href="#hvino">Vino</a></li>
+             <li class="aside_li"><a href="#hwhiskey">whiskey</a></li>
+             <li class="aside_li"><a href="#hotros">otros</a></li>
+             
+             <li class="aside_li"><a href="/html/login.html">Admin</a></li>
+            </ul>
+            
+        </aside>
+
+        <main class="main">
+            
+            <div class="container_foto"></div>
+
+
+              <!-- aqui va el material gastable -->
+           
+            <h3 class="section_h3" id="hmg">Materiales gastables</h3>
+            <p>Todos los elementos que necesitas para disfrutar un buen rato </p>
+            <section class="section" id="mgastable">
+           
+                
+            </section>
+
+            
+            <h3 class="section_h3" id="hron">Ron</h3>
+            <p>Rones tan fuertes que te haran llorar</p>
+            <div class="caja-presentacion" id="caja-ron"></div>
+            
+            <section class="section" id="ron">
+                
+            </section>
+
+            
+            <h3 id="hcervesa">cervesa</h3>
+            <p>Cervesas tan frias que te congelaran el alma </p>
+            <div class="caja-presentacion" id="caja-cervesa"></div>
+            <section class="section" id="cervesa">
+                
+                
+            </section>
+            <h3 id="hvino">Vino</h3>
+            <p>Vinos solo para gente de alta clase</p>
+            <div class="caja-presentacion" id="caja-vino"></div>
+            <section class="section" id="vino">
+
+            </section>
+            <h3 id="hwhiskey">whiskey</h3>
+            <p>Whiskey exclusivos</p>
+            <div class="caja-presentacion" id="caja-whiskey"></div>
+            <section class="section" id="whiskey">
+
+            </section>
+            <h3 id="hotros">otros</h3>
+            <p>Bebidas en general</p>
+            <div class="caja-presentacion" id="caja-otros"></div>
+            <section class="section" id="otros">
+
+            </section>
+            
+        </main>
+        
+        <script src="/js/frontend.js" defer></script>
+        
+        
+     </div>
+
+
+        <footer class="footer">
+            <h4>Grasias por visitar Liquor store la boca </h4>
+
+            <h5>Direcion: C/ Cristóbal Colón 205 la boca / Mamey los hidalgo puerto Plata</h5>
+            <h5>Telefono: 829-462-4983</h5>
+            
+            <div class="instagram">
+
+                <a href="" id="logo-instagram"></a>
+            </div>
+
+
+            <h4>esta pagina fue creada por Randy M francisco</h4>
+        </footer>
+
+        <!-- formularo de añadir al carrito-->
+            <div id="modal-compra" class="modal" style="display: none;">
+                <div class="modal-content">
+              <span id="cerrar-modal" class="close">&times;</span>
+                <img id="modal-imagen" src="" width="100" height="100">
+                <h3 id="modal-nombre"></h3>
+                
+                <label id="lbl_total">Precio</label>
+                <input type="number" id="modal-precio" readonly >
+
+                 <label id="lbl_total">Cantidad</label>
+                <input type="number" id="modal-cantidad" placeholder="Cantidad" min="1"><br>
+                
+                <label id="lbl_total">Total</label>
+                <input type="text" id="inttotal" readonly>
+                <button id="btn-añadir">Añadir al carrito</button>
+                </div>
+            </div>
+    <!-- formularo de añadir al carrito-->
+        
+        
+        
+    </body>
+    </html>
